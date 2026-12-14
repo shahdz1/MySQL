@@ -1,0 +1,5 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/deleteEggs
+method: DELETE
+order: 7000

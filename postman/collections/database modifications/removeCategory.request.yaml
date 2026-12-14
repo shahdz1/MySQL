@@ -1,0 +1,5 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/removeCategory
+method: DELETE
+order: 2000

@@ -1,0 +1,5 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/totalQuantitySold
+method: GET
+order: 8000

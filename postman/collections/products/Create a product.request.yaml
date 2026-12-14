@@ -1,0 +1,18 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/products
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"productName\": \"tea\",\r
+
+    \    \"price\": 70,\r
+
+    \    \"stockQuantity\": 50,\r
+
+    \    \"supplierID\": 1\r
+
+    }"
+order: 2000

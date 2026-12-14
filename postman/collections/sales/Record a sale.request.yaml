@@ -1,0 +1,16 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/sales
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"productID\": 6,\r
+
+    \    \"quantitySold\": 20,\r
+
+    \    \"saleDate\": \"2026-12-4\"\r
+
+    }"
+order: 1000

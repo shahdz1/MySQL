@@ -1,0 +1,5 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/sales/1
+method: GET
+order: 3000

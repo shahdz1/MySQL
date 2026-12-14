@@ -1,0 +1,14 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/suppliers/2
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"supplierName\": \"soss\",\r
+
+    \    \"contactNumber\": \"01111111111\"\r
+
+    }"
+order: 3000
